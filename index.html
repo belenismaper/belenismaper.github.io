@@ -1,172 +1,773 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+      name="description"
+      content="Descubre el Belén de Ismaper en Puertollano: sus escenas, detalles, historia y simbología."
+    />
 
-    <meta name="description" content="Muy pronto podrás visitar el Belén de Ismaper en Puertollano.">
+    <meta name="theme-color" content="#263C32" />
 
-    <meta name="theme-color" content="#263C32">
+    <title>Belén Ismaper</title>
 
-    <title>Belén Ismaper | Próximamente</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="img/favicon.png" />
 
     <!-- Tipografías -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
 
     <!-- Hoja de estilos -->
-    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/styles.css" />
 
-    <!-- Cuenta atrás -->
-    <script src="js/countdown.js" defer></script>
-</head>
+    <!-- Navegación -->
+    <script src="js/menu.js" defer></script>
+    <script src="js/carrusel.js" defer></script>
+    <script src="js/back-to-top.js" defer></script>
+    <script src="js/discovery.js" defer></script>
+  </head>
 
-<body>
+  <body>
+    <!-- =====================================
+         CABECERA Y NAVEGACIÓN
+    ====================================== -->
 
-    <!-- CABECERA -->
     <header class="site-header">
+      <!-- Menú móvil -->
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        type="button"
+        aria-label="Abrir menú de navegación"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
 
-        <a href="#" class="brand" aria-label="Belén Ismaper">
+      <!-- Identidad -->
+      <a href="#inicio" class="brand" aria-label="Belén Ismaper">
+        <img src="img/logo-belen-ismaper.png" alt="" class="brand-icon" />
 
-            <img
-                src="img/logo-belen-ismaper.png"
-                alt=""
-                class="brand-icon"
-            >
+        <span class="brand-title">Belén Ismaper</span>
+      </a>
 
-            <span class="brand-title">Belén Ismaper</span>
-
-        </a>
-
+      <!-- Navegación principal -->
+      <nav
+        class="mobile-menu"
+        id="mobile-menu"
+        aria-label="Navegación principal"
+      >
+        <a href="#inicio">Inicio</a>
+        <a href="#el-belen">El Belén</a>
+        <a href="#desafio">Desafío</a>
+        <a href="#galeria">Galería</a>
+        <a href="#ismaper">Ismaper</a>
+        <a href="#visitanos">Visítanos</a>
+      </nav>
     </header>
 
+    <!-- =====================================
+         CONTENIDO PRINCIPAL
+    ====================================== -->
 
-    <!-- CONTENIDO PRINCIPAL -->
     <main>
+      <!-- 01. INICIO -->
 
-        <section class="hero" aria-labelledby="hero-title">
+      <section class="home-hero page-section" id="inicio">
+        <div class="home-hero-content">
+          <p class="eyebrow">
+            <span></span>
+            Belén Ismaper
+            <span></span>
+          </p>
 
-            <div class="hero-content">
+          <h1>
+            Al caer la tarde
+            <span>nace la esperanza</span>
+          </h1>
 
-                <p class="eyebrow">
-                    <span></span>
-                    Navidad 2026
-                    <span></span>
-                </p>
+          <p class="home-hero-message">
+            Entre las últimas luces del día, descubrimos pastores, calles llenas
+            de vida y una estrella que anuncia el Nacimiento de Jesús.
+          </p>
 
-                <h1 id="hero-title">
-                    Muy pronto<br>
-                    <span>volverá la magia <br> de la Navidad</span>
-                </h1>
+          <a href="#el-belen" class="button-primary">
+            Descubre nuestro Belén
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
 
-                <p class="hero-message">
-                    Estamos preparando cada detalle de nuestro Belén para compartir contigo nuestra ilusión por estas fiestas
-                </p>
+      <!-- INTRODUCCIÓN DE INICIO -->
 
+      <section class="home-intro">
+        <div class="home-intro-content">
+          <p class="section-kicker">Un escenario, muchas historias</p>
 
-                <!-- CUENTA ATRÁS -->
-                <div class="countdown-panel">
+          <h2>La vida cotidiana en tiempos del Nacimiento</h2>
 
-                    <p class="countdown-title">
-                        La espera está a punto de terminar
-                    </p>
+          <p>
+            A lo largo del montaje descubrimos un mundo lleno de actividad:
+            pastores que recorren los alrededores, artesanos que trabajan en sus
+            talleres, comerciantes que atienden sus puestos y viajeros que
+            llegan desde tierras lejanas. Un conjunto de escenas y pequeños
+            detalles que nos invita a detenernos y descubrir todo lo que esconde
+            cada rincón.
+          </p>
+        </div>
+      </section>
 
-                    <div class="countdown" id="countdown">
+      <!-- 02. EL BELÉN -->
 
-                        <div class="time-unit">
-                            <span id="days">--</span>
-                            <small>DÍAS</small>
-                        </div>
+      <section class="content-section belen-section page-section" id="el-belen">
+        <div class="section-heading">
+          <p class="section-kicker">El Belén</p>
 
-                        <div class="time-unit">
-                            <span id="hours">--</span>
-                            <small>HORAS</small>
-                        </div>
+          <h2>Un atardecer lleno de vida</h2>
 
-                        <div class="time-unit">
-                            <span id="minutes">--</span>
-                            <small>MINUTOS</small>
-                        </div>
-
-                        <div class="time-unit">
-                            <span id="seconds">--</span>
-                            <small>SEGUNDOS</small>
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-    </main>
-
-
-    <!-- PIE DE PÁGINA -->
-    <footer class="site-footer">
-
-        <img
-            src="img/silueta-footer-verde.png"
-            alt=""
-            class="footer-silhouette"
-            aria-hidden="true"
-        >
-
-        <div class="footer-content">
-
-            <div class="footer-brand">
-
-                <span class="footer-name">ISMAPER</span>
-
-            </div>
-
-
-            <div class="footer-details">
-
-                <div class="footer-location">
-
-                    <h2>Dónde estamos</h2>
-
-                    <p>
-                        Calle Real, 27<br>
-                        13500 Puertollano (Ciudad Real)
-                    </p>
-
-                </div>
-
-
-                <div class="footer-contact">
-
-                    <h2>Contacto</h2>
-
-                    <p>
-                        <a href="tel:+34926425000">
-                            926 42 50 00
-                        </a>
-                        <br>
-                        <a href="https://www.ismaper.es" target="_blank" rel="noopener noreferrer">
-                            www.ismaper.es
-                        </a>
-                    </p>
-
-                </div>
-
-            </div>
-
-
-            <p class="copyright">
-                Copyright © 2026 Ismaper
-            </p>
-
+          <p>
+            Al caer la tarde, las calles de Belén continúan llenas de actividad.
+            Mientras sus habitantes siguen con sus quehaceres, en sus
+            alrededores está a punto de anunciarse un acontecimiento que
+            cambiará la historia.
+          </p>
         </div>
 
+        <!-- Introducción narrativa -->
+
+        <div class="story-block">
+          <figure class="story-image">
+            <img
+              src="img/belen-fondo.jpeg"
+              alt="Imagen del nacimiento de Jesús"
+              loading="lazy"
+            />
+          </figure>
+
+          <div class="story-text">
+            <h3>La Luz que ilumina a todos</h3>
+
+            <p>
+              El Sol comienza a ponerse y la luz del atardecer tiñe de color los
+              tejados, las calles y los campos. Sin embargo, una estrella
+              aparece en el cielo. Su brillo anuncia un acontecimiento
+              extraordinario y comienza a guiar a quienes, desde distintos
+              lugares, se preparan para emprender el camino hacia Belén.
+            </p>
+
+            <p>
+              En las afueras, los pastores reciben el anuncio del nacimiento del
+              Salvador. En un humilde establo, María y José contemplan al Niño
+              Jesús: la Luz que ilumina a todos.
+            </p>
+          </div>
+        </div>
+
+        <!-- Escenas -->
+
+        <div class="scene-list">
+          <article class="scene-item">
+            <div class="scene-text">
+              <span class="scene-number">01</span>
+
+              <h3>El anuncio a los pastores</h3>
+
+              <p>
+                Al caer la tarde, los pastores buscan refugio en una pequeña
+                gruta entre las montañas. Junto al fuego, preparan la cena y
+                descansan con sus rebaños, ajenos a lo que está a punto de
+                suceder. Allí reciben la visita del ángel, que les anuncia el
+                nacimiento de Jesús y llena la escena con un mensaje de
+                esperanza: «Gloria».
+              </p>
+            </div>
+
+            <div class="scene-placeholder">
+              <img
+                src="img/gruta.jpeg"
+                alt="El anuncio del ángel a los pastores en la gruta"
+              />
+            </div>
+          </article>
+
+          <article class="scene-item scene-reverse">
+            <div class="scene-text">
+              <span class="scene-number">02</span>
+
+              <h3>La entrada a Belén</h3>
+
+              <p>
+                A las puertas de la ciudad nos encontramos con un pastor que
+                conduce su rebaño de ovejas. Sobre el arco de entrada
+                descubrimos una representación de la Virgen de la Cabeza, un
+                guiño conmemorativo al VIII Centenario de su aparición, que se
+                celebra en 2027. Su presencia conecta la tradición de esta
+                advocación con el paisaje montañoso y el mundo de los pastores
+                que rodea nuestro Belén.
+              </p>
+            </div>
+
+            <div class="scene-placeholder">
+              <img
+                src="img/cabeza.jpeg"
+                alt="Pastor conduciendo su rebaño a través del arco de entrada a Belén"
+              />
+            </div>
+          </article>
+
+          <article class="scene-item">
+            <div class="scene-text">
+              <span class="scene-number">03</span>
+
+              <h3>La casa central</h3>
+
+              <p>
+                Esta casa guarda dos historias. En la planta baja encontramos
+                una cocina de inspiración manchega, repleta de productos y
+                platos tradicionales. Entre sus detalles destaca un guiño al
+                villancico «La Marimorena»: los ratones roen los calzones de San
+                José, por lo que no faltan trampas, gatos y pequeños roedores
+                por la estancia.
+              </p>
+
+              <p>
+                En la planta superior, el autor,
+                <strong>Pedro Jesús Ruiz Arroyo</strong>, rinde homenaje a una
+                familiar muy querida que le transmitió su pasión por los belenes
+                y sentía un especial cariño por la costura. Un recuerdo que une
+                tradición y afecto y que forma parte de la historia de este
+                montaje.
+              </p>
+            </div>
+
+            <div class="scene-placeholder">
+              <img
+                src="img/central_superior.jpeg"
+                alt="Habitación de la planta superior de la casa central"
+              />
+            </div>
+          </article>
+
+          <article class="scene-item scene-reverse">
+            <div class="scene-text">
+              <span class="scene-number">04</span>
+
+              <h3>La plaza y el misterio</h3>
+
+              <p>
+                En el corazón de la plaza encontramos el establo, donde los
+                Reyes Magos se encuentran adorando al Niño. En esta escena
+                podemos descubrir pequeños símbolos cargados de significado: el
+                pan y las uvas como ofrenda, que evocan la Eucaristía, y una
+                paloma en su nido que representa al Espíritu Santo.
+              </p>
+
+              <p>
+                A su alrededor, los puestos del mercado dan vida a la plaza.
+                Entre ellos destaca el de los panes y los peces, un símbolo
+                cristiano en el que encontramos doce peces que representan a los
+                apóstoles.
+              </p>
+            </div>
+
+            <div class="scene-placeholder">
+              <img
+                src="img/plaza_misterio.jpeg"
+                alt="Escena del establo con los Reyes Magos adorando al Niño Jesús junto a la plaza del Belén"
+              />
+            </div>
+          </article>
+
+          <article class="scene-item">
+            <div class="scene-text">
+              <span class="scene-number">05</span>
+
+              <h3>La vida entre las calles</h3>
+
+              <p>
+                Al recorrer las calles de Belén descubrimos a sus habitantes
+                ocupados en sus tareas cotidianas. Soldados, zapateros,
+                pescadores, comerciantes... todos ellos dan vida a sus rincones,
+                recreando el ambiente de una ciudad llena de movimiento.
+              </p>
+            </div>
+
+            <div class="scene-placeholder">
+              <img
+                src="img/vida_belen.jpeg"
+                alt="Imagen en la que aparecen varios habitantes de Belén ocupados en sus tareas cotidianas"
+              />
+            </div>
+          </article>
+
+          <article class="scene-item scene-reverse">
+            <div class="scene-text">
+              <span class="scene-number">06</span>
+
+              <h3>La alfarería</h3>
+
+              <p>
+                Al final del recorrido, en el lado derecho del Belén,
+                descubrimos el taller del alfarero. Nos encontramos al artesano
+                trabajando entre sus piezas de cerámica, entre las que destaca
+                una pequeña reproducción de la escena del Nacimiento que tiene
+                ante sus ojos.
+              </p>
+            </div>
+
+            <div class="scene-placeholder">
+              <img
+                src="img/alfarero.jpeg"
+                alt="Fotografía del alfarero en su taller"
+              />
+            </div>
+          </article>
+        </div>
+
+        <!-- Simbología -->
+
+        <div class="symbolism-block">
+          <p class="section-kicker">Más allá de las escenas</p>
+
+          <h3>Los símbolos que cuentan una historia</h3>
+
+          <p class="symbolism-intro">
+            A lo largo del recorrido ya hemos descubierto algunos de los
+            símbolos que forman parte de este Belén. Ahora nos detenemos en
+            ellos para conocer mejor su significado y descubrir cómo cada
+            detalle contribuye a contar la historia del nacimiento de Jesús.
+          </p>
+
+          <div class="symbolism-grid">
+            <article class="symbolism-item">
+              <h4>La estrella</h4>
+              <p>Guía a los viajeros y anuncia el nacimiento de Jesús.</p>
+            </article>
+
+            <article class="symbolism-item">
+              <h4>El pan y las uvas</h4>
+              <p>Representan el pan y el vino de la Eucaristía.</p>
+            </article>
+
+            <article class="symbolism-item">
+              <h4>La paloma</h4>
+              <p>Representa al Espíritu Santo y aparece sobre el establo.</p>
+            </article>
+
+            <article class="symbolism-item">
+              <h4>Los doce peces</h4>
+              <p>Simbolizan a los doce apóstoles.</p>
+            </article>
+
+            <article class="symbolism-item">
+              <h4>Las herramientas de San José</h4>
+              <p>Recuerdan su oficio de carpintero.</p>
+            </article>
+
+            <article class="symbolism-item">
+              <h4>La Virgen de la Cabeza</h4>
+              <p>
+                Su representación sobre el arco de entrada es un homenaje al
+                VIII Centenario de su aparición, que se conmemora en 2027.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03. DESAFÍO -->
+
+      <section class="content-section page-section" id="desafio">
+        <!-- Detalles escondidos -->
+
+        <div class="hidden-details">
+          <h3>Pequeños habitantes, grandes historias</h3>
+
+          <p>
+            A lo largo del Belén descubrimos pequeños habitantes que se esconden
+            entre sus calles, campos y rincones. Ranas, conejitos, búhos,
+            caracoles y otros animales aparecen casi por sorpresa, dando vida al
+            paisaje y completando las escenas.
+          </p>
+
+          <p>
+            Algunos pueden pasar desapercibidos en un primer vistazo, por lo que
+            os invitamos a observar con atención y descubrirlos durante la
+            visita.
+          </p>
+        </div>
+
+        <!-- Juego: descubre los detalles escondidos -->
+
+        <div class="discovery-section">
+          <!-- Separador visual -->
+          <div class="discovery-divider"></div>
+
+          <div class="section-heading">
+            <p class="section-kicker">Un pequeño desafío</p>
+            <h3>¿Serás capaz de encontrarlos?</h3>
+            <p>
+              En nuestro Belén hay tres elementos muy especiales que se
+              encuentran muy bien escondidos. ¿Te atreves a descubrirlos?
+            </p>
+          </div>
+
+          <div class="discovery-grid">
+            <article class="discovery-item" data-item="1">
+              <button
+                class="discovery-card"
+                type="button"
+                aria-label="Descubrir el primer elemento"
+              >
+                <span class="discovery-question">?</span>
+                <span class="discovery-label">Elemento 01</span>
+              </button>
+
+              <div class="discovery-hint">
+                <strong>Pista 1</strong>
+                <p>
+                  "Voy a aprovechar ahora que no está mirando para coger un
+                  trocito de queso."
+                </p>
+              </div>
+
+              <div class="discovery-reveal" hidden>
+                <div class="discovery-image-placeholder">
+                  <img
+                    src="img/raton.jpeg"
+                    alt="Imagen del ratón escondido en la escena de la cocina de la casa central"
+                  />
+                </div>
+              </div>
+            </article>
+
+            <article class="discovery-item" data-item="2">
+              <button
+                class="discovery-card"
+                type="button"
+                aria-label="Descubrir el segundo elemento"
+              >
+                <span class="discovery-question">?</span>
+                <span class="discovery-label">Elemento 02</span>
+              </button>
+
+              <div class="discovery-hint">
+                <strong>Pista 2</strong>
+                <p>
+                  "Desde esta vasija estoy observando todo el Nacimiento sin que
+                  sospechen que estoy aquí."
+                </p>
+              </div>
+
+              <div class="discovery-reveal" hidden>
+                <div class="discovery-image-placeholder">
+                  <img
+                    src="img/conejito.jpeg"
+                    alt="Imagen del conejito escondido en la escena del mercado"
+                  />
+                </div>
+              </div>
+            </article>
+
+            <article class="discovery-item" data-item="3">
+              <button
+                class="discovery-card"
+                type="button"
+                aria-label="Descubrir el tercer elemento"
+              >
+                <span class="discovery-question">?</span>
+                <span class="discovery-label">Elemento 03</span>
+              </button>
+
+              <div class="discovery-hint">
+                <strong>Pista 3</strong>
+                <p>
+                  "No entiendo que está diciendo esa persona con alas, pero el
+                  resto están expresando gran alegría al escucharle."
+                </p>
+              </div>
+
+              <div class="discovery-reveal" hidden>
+                <div class="discovery-image-placeholder">
+                  <img
+                    src="img/topo.jpeg"
+                    alt="Imagen del topo escondido en la escena de la Anunciación"
+                  />
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Ventana de confirmación -->
+
+        <dialog class="discovery-dialog" id="discovery-dialog">
+          <div class="discovery-dialog-content">
+            <h3>¿De verdad quieres desvelar esta imagen?</h3>
+
+            <p>
+              Si continúas, descubrirás uno de los secretos escondidos en
+              nuestro Belén.
+            </p>
+
+            <div class="discovery-dialog-actions">
+              <button type="button" class="discovery-no">No</button>
+
+              <button type="button" class="discovery-yes">Sí, descubrir</button>
+            </div>
+          </div>
+        </dialog>
+      </section>
+
+      <!-- 04. GALERÍA -->
+
+      <section
+        class="content-section gallery-section page-section"
+        id="galeria"
+      >
+        <div class="section-heading">
+          <p class="section-kicker">Cada rincón, una historia</p>
+
+          <h2>Galería de imágenes</h2>
+
+          <p>
+            Una mirada más cercana a las escenas, los personajes y los detalles
+            del Belén.
+          </p>
+        </div>
+
+        <!-- Carrusel Coverflow -->
+
+        <div class="gallery-carousel" id="gallery-carousel">
+          <button
+            class="gallery-arrow gallery-prev"
+            type="button"
+            aria-label="Fotografía anterior"
+          >
+            &#10094;
+          </button>
+
+          <div class="gallery-track"></div>
+
+          <button
+            class="gallery-arrow gallery-next"
+            type="button"
+            aria-label="Fotografía siguiente"
+          >
+            &#10095;
+          </button>
+        </div>
+
+        <div class="gallery-indicators" id="gallery-indicators"></div>
+
+        <dialog class="gallery-lightbox" id="gallery-lightbox">
+          <div class="gallery-lightbox-content">
+            <button
+              class="gallery-lightbox-close"
+              type="button"
+              aria-label="Cerrar imagen"
+            >
+              &times;
+            </button>
+
+            <img src="" alt="" id="gallery-lightbox-image" />
+          </div>
+
+          <button
+            class="lightbox-arrow lightbox-prev"
+            type="button"
+            aria-label="Fotografía anterior"
+          >
+            &#10094;
+          </button>
+
+          <button
+            class="lightbox-arrow lightbox-next"
+            type="button"
+            aria-label="Fotografía siguiente"
+          >
+            &#10095;
+          </button>
+        </dialog>
+      </section>
+
+      <!-- 06. ISMAPER -->
+
+      <section
+        class="content-section company-section page-section"
+        id="ismaper"
+      >
+        <div class="section-heading">
+          <p class="section-kicker">Una iniciativa de</p>
+
+          <h2>Ismaper</h2>
+
+          <p>
+            Este Belén nace de una iniciativa vinculada a Ismaper, con la
+            ilusión de compartir con visitantes y vecinos una tradición que
+            forma parte de nuestra cultura y que merece seguir viva.
+          </p>
+        </div>
+
+        <div class="company-content">
+          <h3>Tradición, ilusión y compromiso</h3>
+
+          <p>
+            Un proyecto que une el espíritu navideño, la tradición belenista y
+            el deseo de acercar esta celebración a todos los que quieran
+            disfrutarla.
+          </p>
+
+          <a
+            href="https://www.ismaper.es"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-link"
+          >
+            Visita la web de Ismaper
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 07. VISÍTANOS -->
+
+      <section
+        class="content-section visit-section page-section"
+        id="visitanos"
+      >
+        <div class="section-heading">
+          <p class="section-kicker">Te esperamos</p>
+
+          <h2>Visítanos</h2>
+
+          <p>
+            Queremos compartir contigo este recorrido y hacerte partícipe de la
+            ilusión que hay detrás de cada escena.
+          </p>
+        </div>
+
+        <div class="visit-content">
+          <div class="visit-information">
+            <h3>Dónde estamos</h3>
+
+            <p>
+              Calle Real, 27<br />
+              13500 Puertollano (Ciudad Real)
+            </p>
+
+            <h3>Detalles de la visita</h3>
+
+            <p class="temporary-note">
+              Exposición en escaparate disponible 24 horas <br />
+              Encendido de luces: todos los días, de 17:30 a 21:00 h <br />
+              Movimiento de figuras: cada 30 min desde el encendido
+            </p>
+
+            <h3>Contacto</h3>
+
+            <p>
+              <a href="tel:+34926411849">926 41 18 49</a>
+              <br />
+              <a href="mailto:info@ismaper.es">info@ismaper.es</a>
+              <br />
+              <a
+                href="https://www.ismaper.es"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                www.ismaper.es
+              </a>
+            </p>
+          </div>
+
+          <div class="map-placeholder">
+            <iframe
+              src="https://www.google.com/maps?q=Calle+Real,+27,+13500+Puertollano,+Ciudad+Real&output=embed"
+              title="Ubicación del Belén Ismaper en Google Maps"
+              width="100%"
+              height="350"
+              style="border: 0"
+              allowfullscreen
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            >
+            </iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =====================================
+         PIE DE PÁGINA
+    ====================================== -->
+
+    <footer class="site-footer">
+      <img
+        src="img/silueta-footer-verde.png"
+        alt=""
+        class="footer-silhouette"
+        aria-hidden="true"
+      />
+
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="footer-name">ISMAPER</span>
+        </div>
+
+        <div class="footer-details">
+          <div class="footer-location">
+            <h2>Dónde estamos</h2>
+
+            <p>
+              Calle Real, 27<br />
+              13500 Puertollano <br />
+              (Ciudad Real)
+            </p>
+          </div>
+
+          <div class="footer-contact">
+            <h2>Contacto</h2>
+
+            <p>
+              <a href="tel:+34926411849"> 926 41 18 49 </a>
+              <br />
+              <a href="mailto:info@ismaper.es"> info@ismaper.es </a>
+              <br />
+              <a
+                href="https://www.ismaper.es"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                www.ismaper.es
+              </a>
+            </p>
+          </div>
+        </div>
+
+        <p class="copyright">© 2026 Ismaper</p>
+      </div>
     </footer>
 
-</body>
+    <button
+      id="back-to-top"
+      class="back-to-top"
+      type="button"
+      aria-label="Volver arriba"
+      title="Volver arriba"
+    >
+      ↑
+    </button>
+  </body>
 </html>
