@@ -98,6 +98,51 @@
 
 
     // ==========================================
+    // X. DETECTAR SISTEMA OPERATIVO
+    // ==========================================
+
+    function detectarSistemaOperativo() {
+    const ua = navigator.userAgent;
+    const platform = navigator.userAgentData?.platform || navigator.platform || "";
+
+    // iPadOS puede identificarse como MacIntel
+    if (
+        (platform === "MacIntel" && navigator.maxTouchPoints > 1) ||
+        /iPad/i.test(ua)
+    ) {
+        return "iPadOS";
+    }
+
+    if (/Windows/i.test(platform) || /Windows/i.test(ua)) {
+        return "Windows";
+    }
+
+    if (/macOS|MacIntel|MacPPC|Macintosh/i.test(platform) ||
+        /Macintosh|Mac OS X/i.test(ua)) {
+        return "macOS";
+    }
+
+    if (/Android/i.test(ua)) {
+        return "Android";
+    }
+
+    if (/iPhone|iPod/i.test(ua)) {
+        return "iOS";
+    }
+
+    if (/CrOS/i.test(ua) || /Chrome OS/i.test(platform)) {
+        return "ChromeOS";
+    }
+
+    if (/Linux/i.test(platform) || /Linux/i.test(ua)) {
+        return "Linux";
+    }
+
+    return "Desconocido";
+}
+
+
+    // ==========================================
     // 5. ENVÍO DE DATOS A GOOGLE APPS SCRIPT
     // ==========================================
 
@@ -143,7 +188,8 @@
         sessionId: sessionId,
         entryTime: entryTime,
         device: detectarDispositivo(),
-        browser: detectarNavegador()
+        browser: detectarNavegador(),
+        os: detectarSistemaOperativo()
     });
 
 
