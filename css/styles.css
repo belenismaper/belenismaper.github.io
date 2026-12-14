@@ -1270,7 +1270,6 @@ h1 span {
     background-color: #263C32;
     color: #F3EBDD;
 
-    font-size: 26px;
     cursor: pointer;
 
     display: flex;
@@ -1284,6 +1283,12 @@ h1 span {
     transition: opacity 0.3s ease,
                 background-color 0.3s ease,
                 visibility 0.3s ease;
+}
+
+.back-to-top svg {
+    width: 23px;
+    height: 23px;
+    display: block;
 }
 
 .back-to-top.visible {
@@ -1669,6 +1674,7 @@ h1 span {
     max-width: 1150px;
     margin: 55px auto 0;
     padding: 0 55px;
+    touch-action: pan-y;
 }
 
 .gallery-track {
@@ -1846,6 +1852,7 @@ h1 span {
     border: none;
     border-radius: 12px;
     box-shadow: none;
+    touch-action: pan-y;
 }
 
 /* Botón de cierre */
