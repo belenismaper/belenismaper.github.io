@@ -10,7 +10,7 @@
     // 1. CONFIGURACIÓN
     // ==========================================
 
-    const API_URL = "https://script.google.com/macros/s/AKfycbwNgirjuteLnKWKwv4CytumyvE05IYlwGb1odWva_sXK_bhxI4KqX79rS-zUDBzGZO8Jw/exec";
+    const API_URL = "https://script.google.com/macros/s/AKfycbwdsGu9slorqt3kmcKWRKq3-5jpy9QMpuDqhgPxkUQWZVbfVDEj4SizjZjC6AiFCoN8YQ/exec";
 
     const SECCIONES = [
         "inicio",
